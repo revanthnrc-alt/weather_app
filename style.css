@@ -1,0 +1,33 @@
+=body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+/* Center everything */
+#weatherResult {
+  margin: 20px;
+  padding: 20px;
+  background: rgba(0,0,0,0.4);
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  max-width: 400px;
+}
+
+/* Forecast container */
+#forecastContainer {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding: 20px;
+}
+
+/* Forecast cards */
+.day-card {
+  min-width: 120px;
+  background: rgba(255,255,255,0.2);
+  padding: 10px;
+  border-radius: 12px;
+  text-align: center;
+  backdrop-filter: blur(5px);
+}
